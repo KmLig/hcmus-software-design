@@ -1,0 +1,6 @@
+# Ignore all node_modules in repo
+**/node_modules/
+
+# Ignore other Node temporary files
+npm-debug.log*
+yarn-error.log*
